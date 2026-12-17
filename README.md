@@ -21,3 +21,8 @@ Here is a list of the projects currently built inside this repository:
 ### 2. [Launch Tic-Tac-Toe Game](https://anit-kumar-16.github.io/web-dev-portfolio/tic-tac-toe%20game/)
 *   **Description:** A classic, fully responsive 2-player board game.
 *   **Key Learning:** DOM manipulation, handling click events, and win/tie condition logic.
+
+
+### [3. Launch Mini-Game](https://anit-kumar-16.github.io/web-dev-portfolio/mini-game/)
+*   **Description:** A 2D side-scrolling jetpack arena shooter featuring solo bot matches, custom squads, and dual-stick touch/keyboard controls (built using AI-assisted prompting and code generation).
+*   **Key Learning:** Prompt engineering for HTML5 Canvas game loops, physics, and responsive touch/keyboard controls.
