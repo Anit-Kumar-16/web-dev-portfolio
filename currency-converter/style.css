@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 2rem 1rem;
+}
+
+.container{
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    max-width: 24rem;
+    margin: 0 auto;
+}
+
+h1{
+    text-align: center;
+}
+
+input, select, button{
+    width: 100%;
+    padding: 0.6rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.dropdowns{
+    display: flex;
+    align-items: flex-end;
+    gap: 0.8rem;
+    margin: 1rem 0;
+}
+
+.select-box{
+    flex: 1;
+}
+
+#result{
+    text-align: center;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+button{
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.select-container{
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 0 0.4rem;
+}
+
+.select-container img{
+    width: 2rem;
+}
+
+.select-container select{
+    border: none;
+    padding: 0.5 rem 0;
+}
+
+#swapbtn{
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding-bottom: 0.4rem;
+}
+
+#rateDate{
+    color: #666;
+    text-align: center;
+    font-size: 0.85rem;
+    margin-top: -0.6rem;
+    margin-bottom: 1rem;
+}
+
+.history-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.history-header h3{
+    margin: 0;
+    font-size: 1rem;
+}
+
+#clearHistoryBtn{
+    width: auto;
+    background-color: transparent;
+    color: #dc2626;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.85rem;
+}
+
+#historyList{
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0 0;
+}
+
+#historyList li{
+    background-color: #f4f6f8;
+    padding: 0.5rem;
+    border-radius: 6px;
+    margin-bottom: 0.4rem;
+    font-size: 0.9rem;
+}
+
+
+/* styling for theme */
+#themebtn{
+    width: auto;
+    display: block;  
+    margin-left: auto;
+    background-color: transparent;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.85rem;
+}
+
+body.dark{          
+    background-color: #121212;
+    color: #f4f4f4;
+}
+
+body.dark .container{      
+    background-color: #1e1e1e;
+}
+
+body.dark input,
+body.dark select,
+body.dark .select-container,
+body.dark #themebtn{
+    background-color: #2a2a2a;
+    color: #f4f4f4;
+    border-color: #444;
+}
+
+body.dark #historyList li{
+    background-color: #2a2a2a;
+}
+
+body.dark #rateDate{
+    color: #aaa;
+}
