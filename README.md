@@ -28,6 +28,6 @@ Here is a list of the projects currently built inside this repository:
 *   **Key Learning:** Prompt engineering for HTML5 Canvas game loops, physics, and responsive touch/keyboard controls.
 
 
-### 4. [Launch currency-converter]((https://anit-kumar-16.github.io/web-dev-portfolio/currency-converter/)
+### 4. [Launch currency-converter](https://anit-kumar-16.github.io/web-dev-portfolio/currency-converter/)
 *   **Description:** A responsive live currency converter supporting 150+ currencies with dynamic country flags, a working swap button, dark/light mode, and saved conversion history.
 *   **Key Learning:** Fetch API (`async/await`), JSON parsing, `localStorage`, keyboard events (`Enter`), and theme toggling with `classList`.
