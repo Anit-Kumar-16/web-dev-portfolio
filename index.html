@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <button id="themebtn" type="button">🌙 Dark</button>
+        <h1>Currency Converter</h1>
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <div class="dropdowns">
+            <div class="select-box">
+                <p>From</p>
+                <div class="select-container">
+                    <img id="fromFlag" src="https://flagsapi.com/US/flat/64.png" alt="flag">
+                    <select id="fromCurr">
+    
+                    </select>
+                </div>
+            </div>
+
+            <span id="swapbtn">⇄</span>
+
+            <div class="select-box">
+                <p>To</p>
+                <div class="select-container">
+                    <img id="toFlag" src="https://flagsapi.com/IN/flat/64.png" alt="flag">
+                    <select id="toCurr">
+
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <p id="result">Click the button to get live rate</p>
+        <p id="rateDate"></p>
+        <button id="convertbtn">Get Exchange Rate</button>
+
+        <div class="history-header">
+            <h3>Recent Conversions</h3>
+            <button id="clearHistoryBtn" type="button">Clear</button>
+        </div>
+
+        <ul id="historyList"></ul>
+    </div>
+    <script src="list.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
