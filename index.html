@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="stylepomo.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="heading">Pomodoro Study Timer</h1>
+
+        <div class="modes">
+            <button class="active" id="focusbtn">Focus (25m)</button>
+            <button id="breakbtn">Break (5m)</button>
+        </div>
+
+        <div id="timerDisplay">25:00</div>
+
+        <div class="controls">
+            <button id="startbtn">Start</button>
+            <button id="pausebtn">Pause</button>
+            <button id="resetbtn">Reset</button>
+        </div>
+
+        <form id="customForm">
+            <input type="number" id="customMinutes" placeholder="Custom minutes" min="1">
+            <button type="submit">Set</button>
+        </form>
+    </div>
+
+    <script src="scriptpomo.js"></script>
+</body>
+</html>
