@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #e1ecf7;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 2rem 1rem;
+}
+
+.container{
+    background-color: rgb(246, 247, 240);
+    max-width: 24rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modes, .controls, #customForm{
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    margin: 1rem 0;
+}
+
+button{
+    padding: 0.5rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    flex: 1;                      /*cover all width */
+    background-color: #e5e7eb;
+}
+
+
+/* something different style */
+.modes button.active{
+    background-color: #2563eb;
+    color: white;
+}
+
+#timerDisplay{
+    font-size: 4rem;
+    font-weight: bold;
+    margin: 1.5rem 0;
+    font-variant-numeric: tabular-nums;          /* locks evry digit to equal width so clock stays steady */
+}
