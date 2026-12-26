@@ -23,11 +23,6 @@ Here is a list of the projects currently built inside this repository:
 *   **Key Learning:** DOM manipulation, handling click events, and win/tie condition logic.
 
 
-### 3. [Launch Mini-Game](https://anit-kumar-16.github.io/web-dev-portfolio/mini-game/)
-*   **Description:** A 2D side-scrolling jetpack arena shooter featuring solo bot matches, custom squads, and dual-stick touch/keyboard controls (built using AI-assisted prompting and code generation).
-*   **Key Learning:** Prompt engineering for HTML5 Canvas game loops, physics, and responsive touch/keyboard controls.
-
-
 ### 4. [Launch Currency Converter](https://anit-kumar-16.github.io/web-dev-portfolio/currency-converter/)
 *   **Description:** A responsive live currency converter supporting 150+ currencies with dynamic country flags, a working swap button, dark/light mode, and saved conversion history.
 *   **Key Learning:** Fetch API (`async/await`), JSON parsing, `localStorage`, keyboard events (`Enter`), and theme toggling with `classList`.
